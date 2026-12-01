@@ -593,3 +593,39 @@ textarea {
     text-align: center;
   }
 }
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero {
+    padding: 72px 0 48px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.25rem, 11vw, 3rem);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .project-thumb {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .section-head {
+    margin-bottom: 40px;
+  }
+
+  .contact-form {
+    padding: 24px 18px;
+  }
+}
